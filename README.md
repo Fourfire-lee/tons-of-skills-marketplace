@@ -77,9 +77,9 @@ Across **378 published packages** in the [claude-code-plugins](https://www.npmjs
 
 | Window        | All packages | Established (>30d) |
 | ------------- | -----------: | -----------------: |
-| Last 24 hours |        1,913 |              1,913 |
-| Last 7 days   |       15,825 |             15,825 |
-| Last 30 days  |       58,643 |             58,643 |
+| Last 24 hours |        2,231 |              2,231 |
+| Last 7 days   |       14,635 |             14,635 |
+| Last 30 days  |       59,755 |             59,755 |
 
 <sub>"Established" excludes packages first published within the last 30 days, so a bulk-publish event doesn't dominate the headline.</sub>
 
@@ -87,18 +87,18 @@ Across **378 published packages** in the [claude-code-plugins](https://www.npmjs
 
 | #   | Package                                                                                                                            | Last 30d |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------- | -------: |
-| 1   | [`@intentsolutionsio/mempool-analyzer`](https://www.npmjs.com/package/@intentsolutionsio/mempool-analyzer)                         |    5,186 |
-| 2   | [`@intentsolutionsio/elevenlabs-pack`](https://www.npmjs.com/package/@intentsolutionsio/elevenlabs-pack)                           |    2,068 |
-| 3   | [`@intentsolutionsio/claude-pack`](https://www.npmjs.com/package/@intentsolutionsio/claude-pack)                                   |    1,695 |
-| 4   | [`@intentsolutionsio/openrouter-pack`](https://www.npmjs.com/package/@intentsolutionsio/openrouter-pack)                           |    1,628 |
-| 5   | [`@intentsolutionsio/arbitrage-opportunity-finder`](https://www.npmjs.com/package/@intentsolutionsio/arbitrage-opportunity-finder) |    1,393 |
-| 6   | [`@intentsolutionsio/jeremy-vertex-ai`](https://www.npmjs.com/package/@intentsolutionsio/jeremy-vertex-ai)                         |    1,375 |
-| 7   | [`@intentsolutionsio/flash-loan-simulator`](https://www.npmjs.com/package/@intentsolutionsio/flash-loan-simulator)                 |    1,243 |
-| 8   | [`@intentsolutionsio/langchain-py-pack`](https://www.npmjs.com/package/@intentsolutionsio/langchain-py-pack)                       |      898 |
-| 9   | [`@intentsolutionsio/cohere-pack`](https://www.npmjs.com/package/@intentsolutionsio/cohere-pack)                                   |      660 |
-| 10  | [`@intentsolutionsio/retellai-pack`](https://www.npmjs.com/package/@intentsolutionsio/retellai-pack)                               |      655 |
+| 1   | [`@intentsolutionsio/mempool-analyzer`](https://www.npmjs.com/package/@intentsolutionsio/mempool-analyzer)                         |    5,146 |
+| 2   | [`@intentsolutionsio/elevenlabs-pack`](https://www.npmjs.com/package/@intentsolutionsio/elevenlabs-pack)                           |    2,415 |
+| 3   | [`@intentsolutionsio/openrouter-pack`](https://www.npmjs.com/package/@intentsolutionsio/openrouter-pack)                           |    1,775 |
+| 4   | [`@intentsolutionsio/claude-pack`](https://www.npmjs.com/package/@intentsolutionsio/claude-pack)                                   |    1,707 |
+| 5   | [`@intentsolutionsio/arbitrage-opportunity-finder`](https://www.npmjs.com/package/@intentsolutionsio/arbitrage-opportunity-finder) |    1,399 |
+| 6   | [`@intentsolutionsio/jeremy-vertex-ai`](https://www.npmjs.com/package/@intentsolutionsio/jeremy-vertex-ai)                         |    1,378 |
+| 7   | [`@intentsolutionsio/flash-loan-simulator`](https://www.npmjs.com/package/@intentsolutionsio/flash-loan-simulator)                 |    1,256 |
+| 8   | [`@intentsolutionsio/langchain-py-pack`](https://www.npmjs.com/package/@intentsolutionsio/langchain-py-pack)                       |      905 |
+| 9   | [`@intentsolutionsio/retellai-pack`](https://www.npmjs.com/package/@intentsolutionsio/retellai-pack)                               |      706 |
+| 10  | [`@intentsolutionsio/cohere-pack`](https://www.npmjs.com/package/@intentsolutionsio/cohere-pack)                                   |      666 |
 
-<sub>Last refreshed 2026-12-23T00:54:48.897Z.</sub>
+<sub>Last refreshed 2026-12-25T00:55:18.806Z.</sub>
 
 <!-- NPM-STATS:END -->
 
